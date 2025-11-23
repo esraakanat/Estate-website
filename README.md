@@ -1,6 +1,6 @@
 # EstateHub - Real Estate Website
 
-A fully functional real estate website built with React, Vite, and Tailwind CSS, similar to Hemnet. This project includes property search, filtering, favorites, and agent dashboard features.
+A fully functional real estate website built with React, Vite, and Tailwind CSS. This project includes property search, filtering, favorites, and agent dashboard features.
 
 ## Features
 
